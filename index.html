@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expanding Cards</title>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <h1 class="page-title">Expanding Cards</h1>
+      <p class="page-subtitle">A simple interaction focused on motion, hierarchy, and clarity.</p>
+    </header>
+    <section class="cards" aria-label="Expanding cards">
+      <button class="card active" aria-pressed="true" style="background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80');">
+        <h2 class="card-title">Explore</h2>
+        <p class="card-content">Discover new places and ideas through immersive visuals.</p>
+      </button>
+      <button class="card" aria-pressed="false" style="background-image: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80');">
+        <h2 class="card-title">Build</h2>
+        <p class="card-content">Create meaningful experiences with thoughtful design.</p>
+      </button>
+      <button class="card" aria-pressed="false" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80');">
+        <h2 class="card-title">Learn</h2>
+        <p class="card-content">Grow your skills with hands-on projects and practice.</p>
+      </button>
+      <button class="card" aria-pressed="false" style="background-image: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80');">
+        <h2 class="card-title">Share</h2>
+        <p class="card-content">Collaborate and showcase your work with others.</p>
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
