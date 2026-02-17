@@ -26,7 +26,8 @@ body {
 .cards {
   display: flex;
   gap: 1rem;
-  min-height: 320px;
+  min-height: 480px; /* Increased height for longer cards */
+  min-width: 200px;
 }
 
 /* Card base */
@@ -40,10 +41,26 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  transition:
-    flex 0.4s ease,
-    background-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.77, 0, 0.175, 1);
   text-align: left;
+  min-height: 600px; /* Make cards longer */
+  max-width: 220px; /* Reduce width */
+}
+/* Overlay for better text contrast */
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.55) 60%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+  transition: background 0.4s cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 /* Focus styles for accessibility */
@@ -60,13 +77,20 @@ body {
 /* Active card */
 .card.active {
   flex: 4;
+  max-width: 420px; /* Allow active card to be a bit wider, but still longer */
 }
 
 /* Typography */
 .card-title {
   font-size: 1.4rem;
-  font-weight: 600;
+  font-weight: 700;
   margin: 0;
+  color: #fff;
+  position: relative;
+  z-index: 2;
+  text-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.7),
+    0 1px 0 #222;
 }
 
 .card-content {
@@ -75,7 +99,13 @@ body {
   line-height: 1.5;
   max-width: 90%;
   opacity: 0;
-  transition: opacity 0.3s ease;
+  color: #f3f4f6;
+  position: relative;
+  z-index: 2;
+  text-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.7),
+    0 1px 0 #222;
+  transition: opacity 0.4s cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 /* Reveal content only when active */
